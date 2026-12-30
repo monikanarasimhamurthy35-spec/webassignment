@@ -1,0 +1,206 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #172554;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Main Container */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header Section */
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #e0eafe;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #172554;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header h3 {
+    color: #2563eb;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 14px;
+    color: #555;
+    margin: 5px 0;
+}
+
+header a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Section Styling */
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #172554;
+    font-size: 22px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* Education */
+.education h3,
+.project h3 {
+    color: #2563eb;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: #2563eb;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Project Section */
+.project {
+    background: #f8fafc;
+    padding: 18px;
+    border-left: 4px solid #2563eb;
+    border-radius: 6px;
+}
+
+.project p {
+    margin-top: 8px;
+}
+
+/* Personal Details */
+.personal-details p {
+    margin-bottom: 8px;
+}
+
+/* Download Button */
+.download-btn {
+    display: block;
+    width: fit-content;
+    margin: 30px auto 10px;
+    padding: 12px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #172554;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header h3 {
+        font-size: 16px;
+    }
+
+    nav {
+        padding: 12px 5%;
+    }
+
+    .skills {
+        gap: 8px;
+    }
+}
+
+/* Print Styling */
+@media print {
+    body {
+        background: white;
+    }
+
+    nav,
+    .download-btn {
+        display: none;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+    }
+}

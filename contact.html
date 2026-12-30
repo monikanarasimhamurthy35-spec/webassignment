@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Contact information."><title>Contact | Monika N</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="site-header"><nav class="container nav-wrap" aria-label="Main navigation"><a class="brand" href="index.html"><span data-profile="name">Monika N</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button><div class="nav-links" id="primary-nav"><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="education.html">Education</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html" aria-current="page">Contact</a></div></nav></header>
+  <main class="container content"><section class="page-intro"><h1>Contact</h1><p class="muted">Only configured contact details appear below. Set your own details in <code>assets/js/profile.js</code>.</p></section>
+    <div class="contact-grid"><dl class="contact-list"><div data-profile-contact="email"><dt>Email</dt><dd><a data-profile-link="email"></a></dd></div><div data-profile-contact="phone"><dt>Phone</dt><dd><a data-profile-link="phone"></a></dd></div><div data-profile-contact="location"><dt>Location</dt><dd data-profile="location"></dd></div><div data-profile-contact="linkedin"><dt>LinkedIn</dt><dd><a data-profile-link="linkedin">LinkedIn profile</a></dd></div></dl>
+      <form class="contact-form" id="contact-form" novalidate><h2>Send a message</h2><div class="form-row"><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required></div><div class="form-row"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div><div class="form-row"><label for="contact-message">Message</label><textarea id="contact-message" name="message" required></textarea></div><button class="btn" type="submit">PREPARE EMAIL</button><p class="form-message" id="form-message" role="status" aria-live="polite"></p><p class="form-note">The form validates in your browser and opens a draft in your email app. It does not store or send form data.</p></form>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span data-profile="name">Monika N</span><span>Contact</span></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script><script src="profile.js"></script><script src="app.js"></script>
+</body></html>
